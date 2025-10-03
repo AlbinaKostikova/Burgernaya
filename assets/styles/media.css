@@ -1,0 +1,202 @@
+@media (max-width: 1024px) {
+  .line1 {
+    gap: 30px;
+    font-size: 18px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .burger {
+    width: 350px;
+    height: 350px;
+  }
+  .menu-card {
+    width: 400px;
+  }
+  .menu {
+    height: 250px;
+  }
+}
+@media (max-width: 768px) {
+  header {
+    min-height: 500px;
+  }
+  .line1 {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  .line2 {
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+    gap: 30px;
+    text-align: center;
+  }
+  .line2-text {
+    align-items: center;
+    gap: 25px;
+  }
+  #p1 {
+    font-size: 28px;
+  }
+  #p2 {
+    font-size: 18px;
+  }
+  .burger {
+    width: 300px;
+    height: 300px;
+    margin-top: -80px;
+  }
+  .menu-card {
+    width: 320px;
+  }
+  .menu {
+    height: 220px;
+  }
+  .menu-title {
+    font-size: 20px;
+  }
+  footer {
+    padding: 25px 20px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-icons {
+    height: 150px;
+  }
+}
+@media (max-width: 426px) {
+  header {
+    min-height: 450px;
+    padding: 0 10px;
+  }
+  #p1 {
+    font-size: 24px;
+  }
+  #p2 {
+    font-size: 16px;
+  }
+  .burger {
+    width: 250px;
+    height: 250px;
+    margin-top: -80px;
+  }
+  .order-button {
+    height: 36px;
+    width: 130px;
+    font-size: 16px;
+  }
+  .line1 {
+    font-size: 16px;
+  }
+  .line2 {
+    gap: 10px;
+    margin: 30px 0;
+  }
+  .logo {
+    font-size: 20px;
+  }
+  .container {
+    padding: 5px;
+  }
+  .container-menu {
+    padding: 20px 10px;
+    gap: 15px;
+  }
+  .menu-card {
+    width: 100%;
+    max-width: 300px;
+  }
+  .menu {
+    height: 180px;
+  }
+  .menu-title {
+    font-size: 18px;
+  }
+  footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: 14px;
+    gap: 15px;
+  }
+  .footer-icons {
+    height: auto;
+    margin-top: 10px;
+    justify-content: center;
+    gap: 15px;
+  }
+  img {
+    height: 40px;
+    width: 40px;
+  }
+}
+@media (max-width: 375px) {
+  header {
+    min-height: 400px;
+  }
+  .line1 {
+    gap: 12px;
+    margin-top: 20px;
+  }
+  .burger {
+    width: 200px;
+    height: 200px;
+  }
+  #p1 {
+    font-size: 22px;
+  }
+  #p2 {
+    font-size: 15px;
+  }
+  .order-button {
+    height: 34px;
+    width: 120px;
+    font-size: 15px;
+  }
+  .menu {
+    height: 160px;
+  }
+  .menu-title {
+    font-size: 16px;
+  }
+  footer {
+    padding: 15px 10px;
+    font-size: 13px;
+    gap: 15px;
+  }
+  .footer-icons {
+    gap: 12px;
+  }
+  img {
+    height: 35px;
+    width: 35px;
+  }
+}
+@media (max-width: 320px) {
+  #p1 {
+    font-size: 20px;
+  }
+  #p2 {
+    font-size: 14px;
+  }
+  .burger {
+    width: 180px;
+    height: 180px;
+  }
+  .menu {
+    height: 140px;
+    background: center;
+  }
+  .menu-title {
+    font-size: 15px;
+  }
+  footer {
+    font-size: 12px;
+  }
+}
