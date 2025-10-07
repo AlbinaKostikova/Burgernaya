@@ -1,4 +1,5 @@
-html, body {
+html,
+body {
   min-height: 100vh;
   overflow-x: hidden;
 }
@@ -66,7 +67,7 @@ header {
   cursor: pointer;
 }
 .burger {
-  background: url("../images/burger1.png") no-repeat center/contain;
+  background: url('../images/burger1.png') no-repeat center/contain;
   height: 400px;
   width: 410px;
   min-height: 200px;
@@ -102,7 +103,7 @@ h2 {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 .menu-title {
   margin-top: 15px;
@@ -110,12 +111,24 @@ h2 {
   font-weight: 600;
   color: #333;
 }
-#menu1 { background: url("../images/burgers.png"); }
-#menu2 { background: url("../images/chicken.png"); }
-#menu3 { background: url("../images/hot-dishes.png"); }
-#menu4 { background: url("../images/zakuski.png"); }
-#menu5 { background: url("../images/salads.png"); }
-#menu6 { background: url("../images/desserts.png"); }
+#menu1 {
+  background: url('../images/burgers.png');
+}
+#menu2 {
+  background: url('../images/chicken.png');
+}
+#menu3 {
+  background: url('../images/hot-dishes.png');
+}
+#menu4 {
+  background: url('../images/zakuski.png');
+}
+#menu5 {
+  background: url('../images/salads.png');
+}
+#menu6 {
+  background: url('../images/desserts.png');
+}
 
 footer {
   width: 100%;
